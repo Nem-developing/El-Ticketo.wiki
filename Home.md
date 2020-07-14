@@ -49,13 +49,16 @@
 > CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL );
 
 7. Ajoutez des utilisateurs  
-Utilisateur possédant seulement les droits de lectures & de création de tickets :
+Sélectionnez la base de donnée concernée :
+> USE Fix;  
+
+Créer un utilisateur possédant seulement les droits de lectures & de création de tickets :
 > INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur1\', \'motdepasse1\', \'0\');  
 
-Utilisateur possédant les droits de lectures, de création de tickets, prendre un ticket en charge et d'archiver seulement les tickets créés par sois-même :
+Créer un utilisateur possédant les droits de lectures, de création de tickets, prendre un ticket en charge et d'archiver seulement les tickets créés par sois-même :
 > INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur2\', \'motdepasse2\', \'1\');  
 
-Utilisateur possédant tout les droits :
+Créer un utilisateur possédant tout les droits :
 > INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur3\', \'motdepasse3\', \'2\');  
 
 
