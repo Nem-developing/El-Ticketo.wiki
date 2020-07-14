@@ -1,0 +1,50 @@
+# Bienvenue sur le wiki de Nix !  
+
+## Installation : 
+
+### Serveur Web : 
+
+1. Mettez à jour votre machine
+> sudo apt-get update   
+> sudo apt-get upgrade  
+
+2. Installez votre serveur LAMP  
+> sudo apt-get install apache2 php libapache2-mod-php mariadb-server php-mysql
+
+3. Installez les modules les plus utilisés  
+> sudo apt-get install php-curl php-gd php-intl php-json php-mbstring php-xml php-zip
+
+***
+
+### Clonez le projet Nix
+
+1. Installer Git  
+> apt-get install git  
+
+2. Déplacez-vous dans les fichiers du serveur web  
+> cd /var/www/html/  
+
+3. Clonez le projet Nix
+> git clone https://github.com/Nem-developing/Nix.git
+
+***
+
+### Base de données : 
+
+1. Connectez-vous en tant que root sur votre serveur.  
+
+2. Accédez à mysql ou mariadb
+> mysql
+
+3. Créez une nouvelle base de donnée
+> CREATE DATABASE \`Fix\`;
+
+4. Créer un nouvel utilisateur & mettez-lui un mot de passe sécurisé.
+> CREATE USER 'Fix-USER'@'localhost' IDENTIFIED BY 'Fix-PASSWORD';
+
+5. Donnez tout les droits sur la base de donnée "Fix" à l'utilisateur précédemment créé.
+> GRANT ALL PRIVILEGES ON \`Fix\`.* TO 'Fix-USER'@'localhost';  
+
+N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
+
+**Bravo ! Vous avez fini l'installation !**
