@@ -49,6 +49,8 @@
 > CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL );
 
 7. Ajoutez des utilisateurs
+> INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur1\', \'motdepasse1\', \'0\');
+
 
 N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
 
