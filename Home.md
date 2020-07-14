@@ -45,6 +45,11 @@
 5. Donnez tout les droits sur la base de donnée "Fix" à l'utilisateur précédemment créé.
 > GRANT ALL PRIVILEGES ON \`Fix\`.* TO 'Fix-USER'@'localhost';  
 
+6. Créer la table pour l'onglet connexion.
+> CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL );
+
+7. Ajoutez des utilisateurs
+
 N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
 
 **Bravo ! Vous avez fini l'installation !**
