@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de Nix !  
+# Bienvenue sur le wiki de Fix !  
 
 ## Installation : 
 
@@ -16,7 +16,7 @@
 
 ***
 
-### Clonez le projet Nix
+### Clonez le projet Fix
 
 1. Installer Git  
 > apt-get install git  
@@ -24,8 +24,8 @@
 2. Déplacez-vous dans les fichiers du serveur web  
 > cd /var/www/html/  
 
-3. Clonez le projet Nix
-> git clone https://github.com/Nem-developing/Nix.git
+3. Clonez le projet Fix
+> git clone https://github.com/Nem-developing/Fix.git
 
 ***
 
