@@ -46,11 +46,11 @@
 > GRANT ALL PRIVILEGES ON \`Fix\`.* TO 'Fix-USER'@'localhost';  
 
 6. Créer la table pour l'onglet connexion.
+Sélectionnez la base de donnée concernée :
+> USE Fix;  
 > CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL );
 
 7. Ajoutez des utilisateurs  
-Sélectionnez la base de donnée concernée :
-> USE Fix;  
 
 Créer un utilisateur possédant seulement les droits de lectures & de création de tickets :
 > INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur1\', \'motdepasse1\', \'0\');  
