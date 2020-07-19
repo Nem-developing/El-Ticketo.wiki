@@ -45,9 +45,11 @@
 5. Donnez tout les droits sur la base de donnée "Fix" à l'utilisateur précédemment créé.
 > GRANT ALL PRIVILEGES ON \`Fix\`.* TO 'Fix-USER'@'localhost';  
 
-6. Créer la table pour l'onglet connexion.
-Sélectionnez la base de donnée concernée :
-> USE Fix;  
+6. Créer la table pour l'onglet connexion.  
+  
+Sélectionnez la base de donnée concernée :  
+> USE Fix;    
+  
 > CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL );
 
 7. Ajoutez des utilisateurs  
