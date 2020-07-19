@@ -11,7 +11,7 @@
 2. Installez votre serveur LAMP  
 > sudo apt-get install apache2 php libapache2-mod-php mariadb-server php-mysql
 
-3. Installez les modules les plus utilisés  
+3. Installez les modules PHP les plus utilisés  
 > sudo apt-get install php-curl php-gd php-intl php-json php-mbstring php-xml php-zip
 
 ***
