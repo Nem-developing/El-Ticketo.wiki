@@ -50,7 +50,7 @@
 Sélectionnez la base de donnée concernée :  
 > USE Fix;    
   
-> CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL );
+> CREATE TABLE \`connexion\` ( \`utilisateur\` varchar(50) NOT NULL, \`motdepasse\` varchar(50) NOT NULL, \`permissions\` int NOT NULL, \`creation\` varchar(10) NOT NULL );
 
 7. Ajoutez des utilisateurs  
 
