@@ -45,26 +45,6 @@
 5. Donnez tout les droits sur la base de donnée "Fix" à l'utilisateur précédemment créé.
 > GRANT ALL PRIVILEGES ON \`Fix\`.* TO 'Fix-USER'@'localhost';  
 
-6. Créer la table pour l'onglet connexion.  
-  
-Sélectionnez la base de donnée concernée :  
-> USE Fix;    
-  
-> CREATE TABLE \`connexion\` ( \`id\` INT PRIMARY KEY NOT NULL AUTO_INCREMENT, \`utilisateur\` varchar(16) NOT NULL, \`motdepasse\` varchar(60) NOT NULL, \`permissions\` int NOT NULL, \`creation\` varchar(10) NOT NULL );
-
-7. Ajoutez des utilisateurs  
-
-Créer un utilisateur possédant seulement les droits de lectures & de création de tickets :
-> INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur1\', \'motdepasse1\', \'0\');  
-
-Créer un utilisateur possédant les droits de lectures, de création de tickets, prendre un ticket en charge et d'archiver seulement les tickets créés par sois-même :
-> INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur2\', \'motdepasse2\', \'1\');  
-
-Créer un utilisateur possédant tout les droits :
-> INSERT INTO \`connexion\` (\`utilisateur\`, \`motdepasse\`, \`permissions\`) VALUES (\'utilisateur3\', \'motdepasse3\', \'2\');  
-
-
-
 N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
 
 **Bravo ! Vous avez fini l'installation !**
