@@ -45,6 +45,6 @@
 5. Donnez tout les droits sur la base de donnée "Fix" à l'utilisateur précédemment créé.
 > GRANT ALL PRIVILEGES ON \`Fix\`.* TO 'Fix-USER'@'localhost';  
 
-N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
+# N'oubliez pas de modifier le fichier "config.php" dans le dossier "config".
 
 **Bravo ! Vous avez fini l'installation !**
